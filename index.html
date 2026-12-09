@@ -4,94 +4,221 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CWH - École de Formation Professionnelle</title>
-
+<title>CWH ÉCOLE | Formation Professionnelle</title>
+<meta name="description" content="CWH École de Formation Professionnelle - Formations en présentiel et en ligne à Alger.">
 <style>
 :root {
-  --blue: #092b50;
-  --gold: #c9a44c;
+  --blue: #123657;
+  --blue2: #204f78;
+  --gold: #c9a64c;
+  --white: #ffffff;
   --light: #f5f7fa;
+  --text: #333b45;
 }
 * {margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
-body {font-family:Arial,sans-serif;color:#172337;background:white}
+body {
+  font-family: Arial, sans-serif;
+  color:var(--text);
+  background:var(--white);
+  line-height:1.7;
+}
 header {
-  position:sticky;top:0;z-index:100;
-  background:white;padding:12px 6%;
-  display:flex;align-items:center;justify-content:space-between;
-  box-shadow:0 2px 15px #0001;flex-wrap:wrap;gap:12px
+  background:white;
+  position:sticky;
+  top:0;
+  z-index:1000;
+  box-shadow:0 2px 12px #00000012;
 }
-.logo {display:flex;align-items:center;gap:12px}
-.logo img {
-  width:75px;height:75px;object-fit:contain;display:block;
+.navbar {
+  max-width:1150px;
+  margin:auto;
+  padding:15px 20px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:15px;
 }
-.logo strong {font-size:22px;color:var(--blue)}
-nav {display:flex;align-items:center;gap:20px;flex-wrap:wrap}
-nav a {text-decoration:none;color:var(--blue);font-weight:bold;font-size:14px}
+.brand {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  color:var(--blue);
+  font-size:25px;
+  font-weight:bold;
+}
+.logo {
+  width:65px;
+  height:65px;
+  object-fit:contain;
+}
+nav {
+  display:flex;
+  align-items:center;
+  gap:22px;
+  flex-wrap:wrap;
+}
+nav a {
+  text-decoration:none;
+  color:var(--blue);
+  font-weight:bold;
+  transition:.3s;
+}
 nav a:hover {color:var(--gold)}
-select {padding:9px;border:1px solid var(--gold);border-radius:7px}
+select {
+  padding:10px 15px;
+  border:2px solid var(--gold);
+  border-radius:10px;
+  background:white;
+  font-size:15px;
+}
 .hero {
-  min-height:570px;padding:90px 8%;
-  display:flex;align-items:center;color:white;
-  background:linear-gradient(110deg,#071e39ed,#0c3965df),
-  url("https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1600&q=80") center/cover;
+  min-height:490px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:70px 20px;
+  color:white;
+  background:linear-gradient(135deg,#102e4d,#285b83);
 }
-.hero-content {max-width:700px;animation:appear 1s ease}
-.hero h1 {font-size:48px;line-height:1.25;margin-bottom:22px}
-.hero h1 span {color:var(--gold)}
-.hero p {font-size:18px;line-height:1.8;margin-bottom:30px}
+.hero-content {max-width:800px}
+.hero h1 {
+  font-size:45px;
+  margin-bottom:15px;
+}
+.hero h1 span {color:#e3c36d}
+.hero p {font-size:19px;margin-bottom:25px}
 .btn {
-  display:inline-block;background:var(--gold);color:var(--blue);
-  padding:14px 25px;border-radius:6px;text-decoration:none;font-weight:bold;
-  transition:.3s
+  display:inline-block;
+  background:var(--gold);
+  color:white;
+  text-decoration:none;
+  padding:13px 27px;
+  border-radius:8px;
+  font-weight:bold;
+  transition:.3s;
 }
-.btn:hover {background:white;transform:translateY(-3px)}
-section {padding:75px 8%}
-.section-title {text-align:center;color:var(--blue);font-size:32px;margin-bottom:18px}
-.subtitle {text-align:center;color:#777;margin-bottom:40px;line-height:1.7}
-.about {background:var(--light);text-align:center}
-.about p {max-width:850px;margin:auto;line-height:1.9;color:#555;font-size:17px}
-.stats {display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
-.stat {background:white;padding:25px;border-radius:12px;box-shadow:0 5px 20px #0001}
-.stat h3 {font-size:32px;color:var(--gold);margin-bottom:8px}
-.stat p {color:var(--blue);font-weight:bold}
-.cards {display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.btn:hover {background:#ae8a35;transform:translateY(-3px)}
+section {padding:70px 20px}
+.container {max-width:1100px;margin:auto}
+.section-title {
+  text-align:center;
+  color:var(--blue);
+  font-size:32px;
+  margin-bottom:15px;
+}
+.line {
+  width:65px;
+  height:4px;
+  background:var(--gold);
+  margin:0 auto 35px;
+  border-radius:5px;
+}
+.about {
+  background:var(--light);
+  text-align:center;
+}
+.about p {
+  max-width:800px;
+  margin:auto;
+  font-size:18px;
+}
+.stats {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+  gap:20px;
+  margin-top:35px;
+}
+.stat {
+  background:white;
+  padding:25px;
+  border-radius:12px;
+  box-shadow:0 4px 15px #0000000b;
+}
+.stat h3 {color:var(--gold);font-size:30px}
+.formations {background:white}
+.cards {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:22px;
+}
 .card {
-  background:white;border:1px solid #eee;padding:28px 22px;
-  border-radius:12px;transition:.3s;box-shadow:0 5px 20px #0001
+  padding:28px;
+  background:white;
+  border:1px solid #e9e9e9;
+  border-radius:18px;
+  box-shadow:0 5px 20px #0000000b;
+  transition:.3s;
 }
-.card:hover {transform:translateY(-7px);border-color:var(--gold)}
-.symbol {font-size:30px;margin-bottom:15px}
-.card h3 {color:var(--blue);margin-bottom:12px}
-.card p {color:#666;line-height:1.7}
-.online {background:var(--blue);color:white;text-align:center}
-.online .section-title {color:white}
-.online p {max-width:750px;margin:15px auto 25px;line-height:1.8;color:#e4eaf1}
+.card:hover {
+  transform:translateY(-6px);
+  box-shadow:0 10px 25px #00000015;
+}
+.card .emoji {font-size:38px;margin-bottom:15px}
+.card h3 {color:var(--blue);font-size:22px;margin-bottom:12px}
+.card p {color:#666;font-size:16px}
+.online {
+  background:var(--blue);
+  color:white;
+  text-align:center;
+}
+.online h2 {color:white}
+.online p {
+  max-width:750px;
+  margin:0 auto 25px;
+  font-size:18px;
+}
 .contact {background:var(--light)}
-.contact-box {
-  max-width:750px;margin:auto;background:white;padding:35px;
-  border-radius:12px;line-height:2.2;overflow-wrap:anywhere
+.contact-grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:20px;
 }
-.contact-box a {color:var(--blue);text-decoration:none}
-footer {background:#061b32;color:white;text-align:center;padding:25px}
-footer a {color:var(--gold);text-decoration:none;margin:0 8px}
-@keyframes appear {
-  from {opacity:0;transform:translateY(25px)}
-  to {opacity:1;transform:translateY(0)}
+.contact-item {
+  background:white;
+  padding:25px;
+  border-radius:12px;
+  text-align:center;
 }
+.contact-item .emoji {font-size:30px}
+.contact-item h3 {color:var(--blue);margin:10px}
+.contact-item a {
+  color:var(--blue2);
+  text-decoration:none;
+  overflow-wrap:anywhere;
+}
+.social {
+  text-align:center;
+  margin-top:30px;
+}
+.social a {
+  display:inline-block;
+  margin:7px;
+  padding:12px 22px;
+  border-radius:8px;
+  text-decoration:none;
+  background:var(--blue);
+  color:white;
+  font-weight:bold;
+}
+.social a:hover {background:var(--gold)}
+footer {
+  background:#0d263e;
+  color:white;
+  padding:28px 20px;
+  text-align:center;
+}
+footer span {color:var(--gold)}
 [dir="rtl"] {text-align:right}
-@media(max-width:800px) {
-  header {justify-content:center}
-  nav {justify-content:center}
-  .hero {min-height:500px;padding:65px 7%}
-  .hero h1 {font-size:35px}
-  .cards {grid-template-columns:repeat(2,1fr)}
-}
-@media(max-width:520px) {
-  .cards,.stats {grid-template-columns:1fr}
-  .logo img {width:60px;height:60px}
-  .logo strong {font-size:19px}
-  .hero h1 {font-size:31px}
-  section {padding:55px 6%}
+[dir="rtl"] .brand {flex-direction:row-reverse}
+@media(max-width:700px) {
+  .navbar {justify-content:center}
+  nav {justify-content:center;gap:13px}
+  .brand {font-size:22px}
+  .hero h1 {font-size:32px}
+  .hero p {font-size:17px}
+  .section-title {font-size:27px}
 }
 </style>
 </head>
@@ -99,126 +226,352 @@ footer a {color:var(--gold);text-decoration:none;margin:0 8px}
 <body>
 
 <header>
-  <div class="logo">
-    <img src="./logo.png" alt="CWH Logo">
-    <strong>CWH ÉCOLE</strong>
-  </div>
+  <div class="navbar">
 
-  <nav>
-    <a href="#accueil" data-fr="Accueil" data-en="Home" data-ar="الرئيسية">Accueil</a>
-    <a href="#apropos" data-fr="À propos" data-en="About us" data-ar="من نحن">À propos</a>
-    <a href="#formations" data-fr="Formations" data-en="Training" data-ar="التكوينات">Formations</a>
-    <a href="#contact" data-fr="Contact" data-en="Contact" data-ar="اتصل بنا">Contact</a>
-    <select id="language" onchange="changeLanguage(this.value)">
+    <div class="brand">
+      <img src="./logo.png" alt="CWH Logo"
+           class="logo"
+           onerror="this.style.display='none'">
+      <span>CWH ÉCOLE</span>
+    </div>
+
+    <nav>
+      <a href="#accueil" data-i="home">Accueil</a>
+      <a href="#apropos" data-i="about">À propos</a>
+      <a href="#formations" data-i="training">Formations</a>
+      <a href="#contact" data-i="contact">Contact</a>
+    </nav>
+
+    <select id="language" onchange="changeLanguage()">
       <option value="fr">Français</option>
       <option value="ar">العربية</option>
       <option value="en">English</option>
     </select>
-  </nav>
+
+  </div>
 </header>
+
+<main>
 
 <section class="hero" id="accueil">
   <div class="hero-content">
-    <h1>
-      <span data-fr="Construisez" data-en="Build" data-ar="ابنِ">Construisez</span>
-      <span data-fr="votre avenir" data-en="your future" data-ar="مستقبلك">votre avenir</span>
-      <span data-fr="avec CWH" data-en="with CWH" data-ar="مع CWH">avec CWH</span>
+    <h1 data-i="welcome">
+      Bienvenue chez <span>CWH ÉCOLE</span>
     </h1>
-    <p data-fr="Développez vos compétences et découvrez de nouvelles opportunités grâce à nos formations professionnelles."
-       data-en="Develop your skills and discover new opportunities through our professional training courses."
-       data-ar="طور مهاراتك واكتشف فرصاً جديدة من خلال تكويناتنا المهنية.">
-      Développez vos compétences et découvrez de nouvelles opportunités grâce à nos formations professionnelles.
+    <p data-i="subtitle">
+      Votre avenir professionnel commence ici.
+      Développez vos compétences et découvrez de nouvelles opportunités.
     </p>
-    <a href="#formations" class="btn" data-fr="Découvrir nos formations" data-en="Discover our courses" data-ar="اكتشف تكويناتنا">Découvrir nos formations</a>
+    <a href="#formations" class="btn" data-i="discover">
+      Découvrir nos formations
+    </a>
   </div>
 </section>
 
 <section class="about" id="apropos">
-  <h2 class="section-title" data-fr="Bienvenue chez CWH" data-en="Welcome to CWH" data-ar="مرحبا بكم في CWH">Bienvenue chez CWH</h2>
-  <p data-fr="CWH est une école de formation professionnelle proposant plus de 150 formations dans différents domaines. Notre objectif est de transmettre des connaissances pratiques et de développer les compétences nécessaires dans le monde professionnel."
-     data-en="CWH is a professional training school offering more than 150 courses in different fields. Our goal is to share practical knowledge and develop skills for the professional world."
-     data-ar="CWH مدرسة للتكوين المهني تقدم أكثر من 150 تكوينا في مجالات مختلفة، بهدف نقل المعارف العملية وتطوير المهارات المهنية.">
-    CWH est une école de formation professionnelle proposant plus de 150 formations dans différents domaines. Notre objectif est de transmettre des connaissances pratiques et de développer les compétences nécessaires dans le monde professionnel.
-  </p>
+  <div class="container">
+    <h2 class="section-title" data-i="aboutTitle">À propos de CWH ÉCOLE</h2>
+    <div class="line"></div>
 
-  <div class="stats">
-    <div class="stat"><h3>150+</h3><p data-fr="Formations" data-en="Courses" data-ar="تكوين">Formations</p></div>
-    <div class="stat"><h3>3</h3><p data-fr="Langues disponibles" data-en="Available languages" data-ar="لغات متاحة">Langues disponibles</p></div>
-    <div class="stat"><h3>Online</h3><p data-fr="Et en présentiel" data-en="And in person" data-ar="وحضوري">Et en présentiel</p></div>
+    <p data-i="aboutText">
+      CWH École est un établissement de formation professionnelle
+      proposant plusieurs formations dans différents domaines.
+      Notre objectif est de développer les compétences pratiques
+      et professionnelles et de favoriser l'apprentissage continu.
+    </p>
+
+    <div class="stats">
+      <div class="stat">
+        <h3>150+</h3>
+        <p data-i="stat1">Formations</p>
+      </div>
+      <div class="stat">
+        <h3>3</h3>
+        <p data-i="stat2">Langues disponibles sur notre site</p>
+      </div>
+      <div class="stat">
+        <h3>2</h3>
+        <p data-i="stat3">Modes de formation : présentiel et en ligne</p>
+      </div>
+    </div>
   </div>
 </section>
 
-<section id="formations">
-  <h2 class="section-title" data-fr="Nos domaines de formation" data-en="Our training fields" data-ar="مجالات التكوين">Nos domaines de formation</h2>
-  <p class="subtitle" data-fr="Des formations variées pour développer votre expérience et vos compétences."
-     data-en="Various courses to develop your experience and skills."
-     data-ar="تكوينات متنوعة لتطوير خبرتك ومهاراتك.">Des formations variées pour développer votre expérience et vos compétences.</p>
+<section class="formations" id="formations">
+  <div class="container">
+    <h2 class="section-title" data-i="trainingTitle">Nos domaines de formation</h2>
+    <div class="line"></div>
 
-  <div class="cards">
-    <div class="card"><div class="symbol">💼</div><h3>Gestion & RH</h3><p data-fr="Ressources humaines, recrutement, gestion administrative et paie." data-en="Human resources, recruitment, administration and payroll." data-ar="الموارد البشرية والتوظيف والتسيير الإداري والأجور.">Ressources humaines, recrutement, gestion administrative et paie.</p></div>
+    <div class="cards">
 
-    <div class="card"><div class="symbol">💻</div><h3 data-fr="Informatique & Bureautique" data-en="IT & Office skills" data-ar="الإعلام الآلي والمكتبية">Informatique & Bureautique</h3><p data-fr="Word, Excel, PowerPoint et outils informatiques." data-en="Word, Excel, PowerPoint and digital tools." data-ar="Word وExcel وPowerPoint والأدوات الرقمية.">Word, Excel, PowerPoint et outils informatiques.</p></div>
+      <div class="card">
+        <div class="emoji">💻</div>
+        <h3 data-i="c1">Informatique et bureautique</h3>
+        <p data-i="p1">Word, Excel, PowerPoint, informatique et outils numériques.</p>
+      </div>
 
-    <div class="card"><div class="symbol">📈</div><h3>Marketing</h3><p data-fr="Marketing digital, commerce et communication." data-en="Digital marketing, business and communication." data-ar="التسويق الرقمي والتجارة والاتصال.">Marketing digital, commerce et communication.</p></div>
+      <div class="card">
+        <div class="emoji">📊</div>
+        <h3 data-i="c2">Gestion et administration</h3>
+        <p data-i="p2">Gestion des ressources humaines, gestion administrative et commerciale.</p>
+      </div>
 
-    <div class="card"><div class="symbol">🦺</div><h3>HSE</h3><p data-fr="Hygiène, sécurité et environnement." data-en="Health, safety and environment." data-ar="النظافة والسلامة والبيئة.">Hygiène, sécurité et environnement.</p></div>
+      <div class="card">
+        <div class="emoji">⚖️</div>
+        <h3 data-i="c3">Droit et fiscalité</h3>
+        <p data-i="p3">Droit du travail, fiscalité et juriste d'entreprise.</p>
+      </div>
 
-    <div class="card"><div class="symbol">⚖️</div><h3 data-fr="Droit & Fiscalité" data-en="Law & Taxation" data-ar="القانون والجباية">Droit & Fiscalité</h3><p data-fr="Droit du travail, fiscalité et juriste d'entreprise." data-en="Labour law, taxation and corporate law." data-ar="قانون العمل والجباية والقانون التجاري.">Droit du travail, fiscalité et juriste d'entreprise.</p></div>
+      <div class="card">
+        <div class="emoji">🩺</div>
+        <h3 data-i="c4">Domaine médical</h3>
+        <p data-i="p4">Délégué médical, délégué commercial et secourisme.</p>
+      </div>
 
-    <div class="card"><div class="symbol">🩺</div><h3 data-fr="Domaine médical" data-en="Medical field" data-ar="المجال الطبي">Domaine médical</h3><p data-fr="Délégué médical, délégué commercial et secourisme." data-en="Medical representative, sales representative and first aid." data-ar="مندوب طبي ومندوب تجاري والإسعافات الأولية.">Délégué médical, délégué commercial et secourisme.</p></div>
+      <div class="card">
+        <div class="emoji">🌍</div>
+        <h3 data-i="c5">Langues</h3>
+        <p data-i="p5">Français, anglais et communication.</p>
+      </div>
 
-    <div class="card"><div class="symbol">🌍</div><h3 data-fr="Langues" data-en="Languages" data-ar="اللغات">Langues</h3><p data-fr="Français, anglais et communication professionnelle." data-en="French, English and professional communication." data-ar="الفرنسية والإنجليزية والتواصل المهني.">Français, anglais et communication professionnelle.</p></div>
+      <div class="card">
+        <div class="emoji">🎨</div>
+        <h3 data-i="c6">Beauté et esthétique</h3>
+        <p data-i="p6">Coiffure, onglerie et soins esthétiques.</p>
+      </div>
 
-    <div class="card"><div class="symbol">🌐</div><h3 data-fr="Commerce international" data-en="International trade" data-ar="التجارة الدولية">Commerce international</h3><p data-fr="Importation, exportation et échanges internationaux." data-en="Import, export and international trade." data-ar="الاستيراد والتصدير والتبادل التجاري الدولي.">Importation, exportation et échanges internationaux.</p></div>
+      <div class="card">
+        <div class="emoji">🎂</div>
+        <h3 data-i="c7">Pâtisserie et cuisine</h3>
+        <p data-i="p7">Pâtisserie traditionnelle et Cake Design.</p>
+      </div>
 
-    <div class="card"><div class="symbol">✨</div><h3 data-fr="Autres domaines" data-en="Other fields" data-ar="مجالات أخرى">Autres domaines</h3><p data-fr="Découvrez également nos autres formations professionnelles." data-en="Discover our other professional courses." data-ar="اكتشفوا أيضا تكويناتنا المهنية الأخرى.">Découvrez également nos autres formations professionnelles.</p></div>
+      <div class="card">
+        <div class="emoji">🦺</div>
+        <h3 data-i="c8">Hygiène et sécurité</h3>
+        <p data-i="p8">HSE, prévention et sécurité au travail.</p>
+      </div>
+
+      <div class="card">
+        <div class="emoji">🌐</div>
+        <h3 data-i="c9">Commerce international</h3>
+        <p data-i="p9">Commerce international et techniques commerciales.</p>
+      </div>
+
+    </div>
   </div>
 </section>
 
 <section class="online">
-  <h2 class="section-title" data-fr="Formations en ligne et en présentiel" data-en="Online and in-person training" data-ar="تكوينات عن بعد وحضوريا">Formations en ligne et en présentiel</h2>
-  <p data-fr="Choisissez le mode d'apprentissage qui vous convient. Participez à nos formations en présentiel ou profitez de nos formations en ligne."
-     data-en="Choose the learning method that suits you. Attend our in-person courses or benefit from our online training."
-     data-ar="اختَر طريقة التعلم التي تناسبك. شارك في تكويناتنا الحضورية أو استفد من تكويناتنا عبر الإنترنت.">
-    Choisissez le mode d'apprentissage qui vous convient. Participez à nos formations en présentiel ou profitez de nos formations en ligne.
-  </p>
-  <a class="btn" href="https://wa.me/213549575942" target="_blank" data-fr="Inscrivez-vous maintenant" data-en="Register now" data-ar="سجل الآن">Inscrivez-vous maintenant</a>
-</section>
-
-<section class="contact" id="contact">
-  <h2 class="section-title" data-fr="Contactez-nous" data-en="Contact us" data-ar="تواصلوا معنا">Contactez-nous</h2>
-  <p class="subtitle" data-fr="Nous sommes à votre écoute pour toute information." data-en="We are here to answer your questions." data-ar="نحن في خدمتكم للإجابة عن استفساراتكم.">Nous sommes à votre écoute pour toute information.</p>
-
-  <div class="contact-box">
-    📍 <strong data-fr="Adresse" data-en="Address" data-ar="العنوان">Adresse</strong> : La cité universitaire des filles, Bab Ezzouar, Alger<br>
-    📞 <strong data-fr="Téléphone" data-en="Phone" data-ar="الهاتف">Téléphone</strong> : <a href="tel:0549575942">0549 57 59 42</a><br>
-    💬 WhatsApp : <a href="https://wa.me/213549575942" target="_blank">Contactez-nous</a><br>
-    ✉️ Email : <a href="mailto:ecole.cwh@gmail.com">ecole.cwh@gmail.com</a><br>
-    📷 Instagram : <a href="https://www.instagram.com/ecole_cwh/" target="_blank">@ecole_cwh</a><br>
-    📘 Facebook : <a href="https://www.facebook.com/ecolecwh" target="_blank">Ecole CWH</a>
+  <div class="container">
+    <h2 class="section-title" data-i="onlineTitle">
+      Formations en présentiel et en ligne
+    </h2>
+    <div class="line"></div>
+    <p data-i="onlineText">
+      Choisissez le mode d'apprentissage qui vous convient.
+      CWH ÉCOLE vous propose des formations en présentiel
+      ainsi que des formations en ligne pour apprendre où que vous soyez.
+    </p>
+    <a href="#contact" class="btn" data-i="join">Contactez-nous</a>
   </div>
 </section>
 
+<section class="contact" id="contact">
+  <div class="container">
+    <h2 class="section-title" data-i="contactTitle">Contactez-nous</h2>
+    <div class="line"></div>
+
+    <div class="contact-grid">
+
+      <div class="contact-item">
+        <div class="emoji">📞</div>
+        <h3 data-i="phone">Téléphone</h3>
+        <a href="tel:+213549575942">0549 57 59 42</a>
+      </div>
+
+      <div class="contact-item">
+        <div class="emoji">✉️</div>
+        <h3>Email</h3>
+        <a href="mailto:ecole.cwh@gmail.com">ecole.cwh@gmail.com</a>
+      </div>
+
+      <div class="contact-item">
+        <div class="emoji">📍</div>
+        <h3 data-i="address">Adresse</h3>
+        <p data-i="location">Cité universitaire des filles, Bab Ezzouar, Alger.</p>
+      </div>
+
+    </div>
+
+    <div class="social">
+      <a href="https://www.instagram.com/ecole_cwh/"
+         target="_blank" rel="noopener">Instagram</a>
+
+      <a href="https://www.facebook.com/ecolecwh"
+         target="_blank" rel="noopener">Facebook</a>
+
+      <a href="https://wa.me/213549575942"
+         target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
 <footer>
-  <p>© 2026 CWH École de Formation Professionnelle</p>
-  <p style="margin-top:12px">
-    <a href="https://www.instagram.com/ecole_cwh/" target="_blank">Instagram</a>
-    <a href="https://www.facebook.com/ecolecwh" target="_blank">Facebook</a>
-    <a href="https://wa.me/213549575942" target="_blank">WhatsApp</a>
-  </p>
+  <p>© 2026 <span>CWH ÉCOLE</span> - <span data-i="rights">Tous droits réservés.</span></p>
 </footer>
 
 <script>
-function changeLanguage(lang) {
-  document.querySelectorAll("[data-fr]").forEach(el => {
-    if (el.dataset[lang]) {
-      el.textContent = el.dataset[lang];
-    }
-  });
+const translations = {
+
+fr: {
+home:"Accueil",
+about:"À propos",
+training:"Formations",
+contact:"Contact",
+welcome:'Bienvenue chez <span>CWH ÉCOLE</span>',
+subtitle:"Votre avenir professionnel commence ici. Développez vos compétences et découvrez de nouvelles opportunités.",
+discover:"Découvrir nos formations",
+aboutTitle:"À propos de CWH ÉCOLE",
+aboutText:"CWH École est un établissement de formation professionnelle proposant plusieurs formations dans différents domaines. Notre objectif est de développer les compétences pratiques et professionnelles et de favoriser l'apprentissage continu.",
+stat1:"Formations",
+stat2:"Langues disponibles sur notre site",
+stat3:"Modes de formation : présentiel et en ligne",
+trainingTitle:"Nos domaines de formation",
+c1:"Informatique et bureautique",
+p1:"Word, Excel, PowerPoint, informatique et outils numériques.",
+c2:"Gestion et administration",
+p2:"Gestion des ressources humaines, gestion administrative et commerciale.",
+c3:"Droit et fiscalité",
+p3:"Droit du travail, fiscalité et juriste d'entreprise.",
+c4:"Domaine médical",
+p4:"Délégué médical, délégué commercial et secourisme.",
+c5:"Langues",
+p5:"Français, anglais et communication.",
+c6:"Beauté et esthétique",
+p6:"Coiffure, onglerie et soins esthétiques.",
+c7:"Pâtisserie et cuisine",
+p7:"Pâtisserie traditionnelle et Cake Design.",
+c8:"Hygiène et sécurité",
+p8:"HSE, prévention et sécurité au travail.",
+c9:"Commerce international",
+p9:"Commerce international et techniques commerciales.",
+onlineTitle:"Formations en présentiel et en ligne",
+onlineText:"Choisissez le mode d'apprentissage qui vous convient. CWH ÉCOLE vous propose des formations en présentiel ainsi que des formations en ligne pour apprendre où que vous soyez.",
+join:"Contactez-nous",
+contactTitle:"Contactez-nous",
+phone:"Téléphone",
+address:"Adresse",
+location:"Cité universitaire des filles, Bab Ezzouar, Alger.",
+rights:"Tous droits réservés."
+},
+
+ar: {
+home:"الرئيسية",
+about:"من نحن",
+training:"التكوينات",
+contact:"اتصل بنا",
+welcome:'مرحبا بكم في <span>CWH ÉCOLE</span>',
+subtitle:"مستقبلكم المهني يبدأ هنا. طوروا مهاراتكم واكتشفوا فرصا جديدة.",
+discover:"اكتشفوا تكويناتنا",
+aboutTitle:"من نحن؟",
+aboutText:"CWH École مؤسسة للتكوين المهني تقدم العديد من التكوينات في مختلف المجالات. هدفنا هو تطوير المهارات العملية والمهنية وتشجيع التعلم المستمر.",
+stat1:"تكوين",
+stat2:"لغات متاحة في الموقع",
+stat3:"طريقتان للتكوين: حضوري وعن بعد",
+trainingTitle:"مجالات التكوين",
+c1:"الإعلام الآلي والمكتبية",
+p1:"Word وExcel وPowerPoint والأدوات الرقمية.",
+c2:"التسيير والإدارة",
+p2:"تسيير الموارد البشرية والتسيير الإداري والتجاري.",
+c3:"القانون والجباية",
+p3:"قانون العمل والجباية وقانون المؤسسات.",
+c4:"المجال الطبي",
+p4:"مندوب طبي، مندوب تجاري والإسعافات الأولية.",
+c5:"اللغات",
+p5:"الفرنسية والإنجليزية والتواصل.",
+c6:"الجمال والتجميل",
+p6:"الحلاقة وتركيب الأظافر والعناية الجمالية.",
+c7:"الحلويات والطبخ",
+p7:"الحلويات التقليدية وCake Design.",
+c8:"النظافة والسلامة",
+p8:"الصحة والسلامة المهنية والوقاية.",
+c9:"التجارة الدولية",
+p9:"التجارة الدولية والتقنيات التجارية.",
+onlineTitle:"تكوينات حضورية وعن بعد",
+onlineText:"اختاروا طريقة التعلم المناسبة لكم. تقدم CWH ÉCOLE تكوينات حضورية وكذلك تكوينات عبر الإنترنت للتعلم أينما كنتم.",
+join:"اتصلوا بنا",
+contactTitle:"تواصلوا معنا",
+phone:"الهاتف",
+address:"العنوان",
+location:"الإقامة الجامعية للبنات، باب الزوار، الجزائر.",
+rights:"جميع الحقوق محفوظة."
+},
+
+en: {
+home:"Home",
+about:"About us",
+training:"Training",
+contact:"Contact",
+welcome:'Welcome to <span>CWH ÉCOLE</span>',
+subtitle:"Your professional future starts here. Develop your skills and discover new opportunities.",
+discover:"Discover our training",
+aboutTitle:"About CWH ÉCOLE",
+aboutText:"CWH École is a professional training institution offering various courses in different fields. Our goal is to develop practical and professional skills and encourage continuous learning.",
+stat1:"Training courses",
+stat2:"Languages available on our website",
+stat3:"Training methods: in-person and online",
+trainingTitle:"Our training fields",
+c1:"IT and Office Skills",
+p1:"Word, Excel, PowerPoint, IT and digital tools.",
+c2:"Management and Administration",
+p2:"Human resources, administrative and commercial management.",
+c3:"Law and Taxation",
+p3:"Labor law, taxation and business law.",
+c4:"Medical Field",
+p4:"Medical representative, sales representative and first aid.",
+c5:"Languages",
+p5:"French, English and communication.",
+c6:"Beauty and Aesthetics",
+p6:"Hairdressing, nail care and beauty treatments.",
+c7:"Pastry and Cooking",
+p7:"Traditional pastry and Cake Design.",
+c8:"Health and Safety",
+p8:"HSE, prevention and workplace safety.",
+c9:"International Trade",
+p9:"International trade and commercial techniques.",
+onlineTitle:"In-person and Online Training",
+onlineText:"Choose the learning method that suits you. CWH ÉCOLE offers in-person and online training so you can learn wherever you are.",
+join:"Contact us",
+contactTitle:"Get in Touch",
+phone:"Phone",
+address:"Address",
+location:"Girls' University Residence, Bab Ezzouar, Algiers.",
+rights:"All rights reserved."
+}
+
+};
+
+function changeLanguage() {
+  const lang = document.getElementById("language").value;
+  const words = translations[lang];
+
   document.documentElement.lang = lang;
   document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+
+  document.querySelectorAll("[data-i]").forEach(element => {
+    const key = element.getAttribute("data-i");
+    if (words[key] !== undefined) {
+      element.innerHTML = words[key];
+    }
+  });
 }
+
 </script>
 
 </body>
-</html>
+ </html>
+ 
